@@ -1,0 +1,24 @@
+Gladys SETRAM Le Mans integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of SETRAM (Société d'économie mixte des transports en commun de
+l'agglomération mancelle), the public transport network of Le Mans Métropole,
+published on
+https://transport.data.gouv.fr/datasets/gtfs-du-reseau-des-transports-bus-et-tramway-setram-circulant-sur-le-territoire-le-mans-metropole
+(files served by the Mecatran platform, eur.mecatran.com, with the public key
+of the dataset) under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: SETRAM,
+Le Mans Métropole. The widgets show the source (SETRAM) and the time of each
+reading. The files under test/fixtures are extracts of these data, kept under
+the same licence.
+
+The logo on cover.jpg and docs/assets/cover.svg is "Setram-nv.png" by
+Kyllianauville, Wikimedia Commons, CC BY-SA 4.0
+(https://commons.wikimedia.org/wiki/File:Setram-nv.png); the marks belong to
+SETRAM and Le Mans Métropole.
+
+This community integration is not affiliated with, endorsed or sponsored by
+SETRAM, Le Mans Métropole or Mecatran.

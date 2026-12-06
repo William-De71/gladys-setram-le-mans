@@ -1,0 +1,6 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date,service_name
+B-PS-2627B-HB-DI-PS-Dimanche-26,0,0,0,0,0,0,1,20261206,20261220,2026-12-06 → 12-20 (3 dim)
+B-PS-2627B-HB-SE-PS-L-Ma-J-V-00,1,1,0,1,1,0,0,20261105,20270219,"2026-11-05 → 2027-02-19 (13 lun, 13 mar, 14 jeu, 14 ven)"
+FSDIMJF,0,0,0,0,0,0,1,20261108,20270221,
+T-PS-2627A-HT-DIRFN-Dimanche-71,0,0,0,0,0,0,1,20261206,20261220,2026-12-06 → 12-20 (3 dim)
+T-PS-2627A-HT-SE-PS-Semaine-30,1,1,1,1,1,0,0,20261104,20270219,"2026-11-04 → 2027-02-19 (13 lun, 13 mar, 13 mer, 13 jeu, 14 ven)"

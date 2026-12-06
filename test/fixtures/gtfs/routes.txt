@@ -1,0 +1,66 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color,route_sort_order,direction0_name,direction1_name,ext_source,ext_type
+T1,SETRAM,T1,Antarès-Stade Marie Marvingt - Université,0,E4151E,FFFFFF,1,Antarès-Stade Marie Marvingt,Université,SETRAM,
+T2,SETRAM,T2,Espal-Arche de la Nature – Bellevue-Hauts de C.,0,0D65AE,FFFFFF,2,Espal-Arche de la Nature,Bellevue-Hauts de Coulaines,SETRAM,
+T3,SETRAM,T3,Allonnes-Bois Joli - Gares,3,5FB34C,FFFFFF,5,Allonnes-Bois Joli (Allonnes),Gares,SETRAM,
+C4,SETRAM,C4,St-Joseph/St-Georges - Bellevue-Hauts de Coulaines,3,009CBC,FFFFFF,2009,St-Georges / St-Joseph (Pruillé-le-Chétif),Bellevue-Hauts de Coulaines,SETRAM,
+5,SETRAM,5,Gazonfier - Oasis-Centre des Expositions,3,FCD500,000000,2010,Gazonfier,Oasis-Centre des Expositions,SETRAM,
+6,SETRAM,6,République - St-Martin,3,E50B7E,FFFFFF,2020,République,St-Martin,SETRAM,
+7,SETRAM,7,Éperon via Auchan,3,EF861D,000000,2030,,Éperon via Auchan (La Chapelle-St-Aubin),SETRAM,
+8,SETRAM,8,Le Cadran / Myosotis - Zamenhof,3,C5D30D,000000,2031,Le Cadran / Myosotis (La Chapelle-St-Aubin),Zamenhof,SETRAM,
+10A,SETRAM,10A,Oasis-Centre des Expo. par Pontlieue et Glonnières,3,E9511B,FFFFFF,2040,,Oasis-Centre des Expositions via Pontlieue et Glonnières,SETRAM,
+10B,SETRAM,10B,Oasis-Centre des Exp. par Glonnières et Pontlieue,3,E9511B,FFFFFF,2050,Oasis-Centre des Expositions via Glonnières et Pontlieue,,SETRAM,
+11,SETRAM,11,Mairie Le Mans - Closerie,3,B07BA7,FFFFFF,2060,Mairie Le Mans,Closerie (Coulaines),SETRAM,
+12,SETRAM,12,Domaine de Beauregard - St-Martin,3,EA5178,FFFFFF,2070,Domaine de Beauregard,St-Martin,SETRAM,
+13,SETRAM,13,Gare routière - Mairie Arnage,3,8A3E90,FFFFFF,2080,Gare routière,Mairie Arnage (Arnage),SETRAM,
+14,SETRAM,14,Parc Manceau - Gare routière,3,7DBDE9,000000,2090,Parc Manceau,Gare routière,SETRAM,
+15,SETRAM,15,Le Verger - Guetteloup,3,9A1915,FFFFFF,3000,Le Verger (Coulaines),Guetteloup,SETRAM,
+16,SETRAM,16,Lafayette - Californie,3,2A3179,FFFFFF,3010,Lafayette,Californie,SETRAM,
+20,SETRAM,20,Mairie Aigné - Éperon,3,AB358B,FFFFFF,3030,Mairie Aigné (Aigné),Éperon,SETRAM,
+21,SETRAM,21,St-Martin - Mairie Arnage,3,AAD194,000000,3040,St-Martin,Mairie Arnage (Arnage),SETRAM,
+22,SETRAM,22,Place des commerces via Zamenhof,3,8799CC,000000,3050,Zamenhof via Place des Commerces (Sargé-lès-Le-Mans),,SETRAM,
+23,SETRAM,23,République - Beaulieu,3,EA787E,000000,3060,République,Beaulieu (Yvré-l'Évêque),SETRAM,
+24,SETRAM,24,Mairie Ruaudin - Stade Mulsanne,3,8AB531,000000,3070,Mairie Ruaudin (Ruaudin),Stade Mulsanne (Mulsanne),SETRAM,
+25,SETRAM,25,République - Gare Champagné / Place de l'Eglise,3,99BEBB,000000,3080,République,Gare Champagné (Champagné) / Place de l'Église (Fatines),SETRAM,
+26,SETRAM,26,St-Georges / St-Joseph - Les Hautes Métairies,3,F6A758,000000,3090,St-Georges / St-Joseph (Pruillé-le-Chétif),Les Hautes Métairies (Allonnes),SETRAM,
+28,SETRAM,28,Four à Chanvre - Mairie Rouillon,3,63519D,FFFFFF,4010,Four à Chanvre,Mairie Rouillon,SETRAM,
+30,SETRAM,30,Gare Sud - Les Croisettes,3,9C4465,FFFFFF,4012,Gare Sud,Les Croisettes,SETRAM,
+32,SETRAM,32,Le Parc / Stade Asnillé - Gare Sud,3,4D162F,FFFFFF,4014,Stade Asnillé (Pruillé-le-Chétif) / Le Parc (Fay),Gare Sud,SETRAM,
+33,SETRAM,33,La Denisière - Université,3,008C8E,FFFFFF,4020,La Denisière (Chaufour-Notre-Dame),Université,SETRAM,
+34,SETRAM,34,Centre Commercial - Gare Sud,3,016060,FFFFFF,4030,Centre Commercial (St-Georges-du-Bois),Gare Sud,SETRAM,
+35,SETRAM,35,Gare Sud - Sécurité Sociale,3,053A38,FFFFFF,4035,Gare Sud,Sécurité Sociale,SETRAM,
+100,SETRAM,100,Aigné/LaMilesse/St-Saturnin/LaChapelle-Col.Mûriers,3,2F2B5B,FFFFFF,10100,Grand Rolland / Antonnière (Aigné),Collège des Mûriers,SETRAM,712
+101,SETRAM,101,Aigné/La Milesse/La Chapelle - Collège Épine,3,2F2B5B,FFFFFF,10101,Mairie Aigné (Aigné),Collège Épine,SETRAM,712
+102,SETRAM,102,Aigné/La Milesse/St-Saturnin-Collège La Madeleine,3,2F2B5B,FFFFFF,10102,Collège La Madeleine,Gymnase / Grand Rolland (Aigné),SETRAM,712
+103,SETRAM,103,Aigné/La Milesse/St-Saturnin-Washington/Funay/Sud,3,2F2B5B,FFFFFF,10103,,"Lycées Washington, Funay et Sud",SETRAM,712
+104,SETRAM,104,Mairie Le Mans - Lycée Les Horizons,3,2F2B5B,FFFFFF,10104,,,SETRAM,712
+110,SETRAM,110,Mulsanne/Ruaudin - Lycées Sud/Funay/St-Charles,3,2F2B5B,FFFFFF,10110,Stade Mulsanne (Mulsanne),"Lycées Sud, Funay et St-Charles",SETRAM,712
+111,SETRAM,111,Mulsanne/Ruaudin - Lycées Montesquieu /Bellevue,3,2F2B5B,FFFFFF,10111,"Lycées Washington, Montesquieu et Bellevue",Stade Mulsanne (Mulsanne),SETRAM,712
+112,SETRAM,112,Mulsanne - Lycée André Malraux,3,2F2B5B,FFFFFF,10112,Stade Mulsanne (Mulsanne),Lycées André Malraux,SETRAM,712
+113,SETRAM,113,Ruaudin - Collège Bérangère de Navarre,3,2F2B5B,FFFFFF,10113,Les Landes (Ruaudin),Collège Bérengère de Navarre,SETRAM,712
+114,SETRAM,114,Ruaudin/Mulsanne - Collège Bollée,3,2F2B5B,FFFFFF,10114,Les Landes (Ruaudin),Collège Bollée,SETRAM,712
+115,SETRAM,115,Allonnes- Lycée Claude Chappe,3,2F2B5B,FFFFFF,10115,,,SETRAM,712
+120,SETRAM,120,Fatines/Champagné - Lycées Sud/Funay/Washington,3,2F2B5B,FFFFFF,10120,Place de l'Église (Fatines),"Lycées Sud, Funay et Washington",SETRAM,712
+121,SETRAM,121,Fatines/Champagné/Yvré-Lycée Bellevue/Montesquieu,3,2F2B5B,FFFFFF,10121,Place de l'Église (Fatines),Lycées Bellevue et Montesquieu,SETRAM,712
+122,SETRAM,122,Yvré-L'Évêque - Collège Pasteur,3,2F2B5B,FFFFFF,10122,Clos du Puits (Yvré-L'Évêque),Collège Pasteur,SETRAM,712
+123,SETRAM,123,Fatines - Collège Wilbur Wright,3,2F2B5B,FFFFFF,10123,Les Landes de Bécanne (Fatines),,SETRAM,712
+124,SETRAM,124,Fatines - Collège Wilbur Wright,3,2F2B5B,FFFFFF,10124,La Bodinière (Fatines),Collège Wilbur Wright,SETRAM,712
+125,SETRAM,125,Fatines - Collège Wilbur Wright,3,2F2B5B,FFFFFF,10125,Parking avant carrefour (Fatines),Collège Wilbur Wright,SETRAM,712
+130,SETRAM,130,Sargé-lès-Le-Mans - Collèges La Psallette/Tolstoï,3,2F2B5B,FFFFFF,10130,Bignon (Sargé-lès-Le-Mans),Collèges Tolstoï et La Psallette,SETRAM,712
+140,SETRAM,140,Allonnes/StGDuBois-LeMarin/Kennedy/Pasteur/Lyautey,3,2F2B5B,FFFFFF,10140,La Hardangère (Allonnes),Collèges Le Marin et Kennedy / Écoles Pasteur et Lyautey,SETRAM,712
+141,SETRAM,141,Rouillon - Col. Vieux Colombier/St-Joseph La Salle,3,2F2B5B,FFFFFF,10141,Tourellerie (Rouillon),Collège Vieux Colombier / Lycée St-Joseph La Salle,SETRAM,712
+142,SETRAM,142,Rouillon - Lycée André Malraux,3,2F2B5B,FFFFFF,10142,Tourellerie (Rouillon),Lycée André Malraux,SETRAM,712
+150,SETRAM,150,St-Georges-du-Bois - Collège Kennedy/Le Marin,3,2F2B5B,FFFFFF,10150,Centre Commerciale (St-Georges-du-Bois),Collèges Le Marin et Kennedy,SETRAM,712
+151,SETRAM,151,St-Georges-du-Bois - Lycée St-Joseph La Salle,3,2F2B5B,FFFFFF,10151,Centre Commerciale (St-Georges-du-Bois),Lycée St-Joseph La Salle,SETRAM,712
+152,SETRAM,152,Le Parc / St-Georges-du-Bois - Lycée André Malraux,3,2F2B5B,FFFFFF,10152,Le Parc (Fay),Lycée André Malraux,SETRAM,712
+153,SETRAM,153,Chaufour/Fay/Pruillé - St-Joseph/Vieux Colombier,3,2F2B5B,FFFFFF,10153,Maisons Rouges (Trangé),Lycée St-Joseph La Salle / Collège Vieux Colombier,SETRAM,712
+154,SETRAM,154,Fay/Pruillé - St-Joseph La Salle/Vieux Colombier,3,2F2B5B,FFFFFF,10154,Route de Fay (Pruillé-le-Chétif),Lycée St-Joseph La Salle / Collège Vieux Colombier,SETRAM,712
+155,SETRAM,155,Trangé/Chaufour-Notre-Dame - Col. A.Paré / Mûriers,3,2F2B5B,FFFFFF,10155,Ancien Étang (Trangé),Collèges des Mûriers et Ambroise Paré,SETRAM,712
+160,SETRAM,160,Foresterie - Collège Épine,3,2F2B5B,FFFFFF,10160,Foresterie,Collège Épine,SETRAM,712
+161,SETRAM,161,Foresterie - École Louise Labé,3,2F2B5B,FFFFFF,10161,Foresterie,École Louise Labé,SETRAM,712
+162,SETRAM,162,Mairie Le Mans - Lycée Ste-Catherine,3,2F2B5B,FFFFFF,10162,Mairie Le Mans,Lycée Ste-Catherine,SETRAM,712
+163,SETRAM,163,Gare routière - Lycée Ste-Catherine,3,2F2B5B,FFFFFF,10163,Gare routière,Lycée Ste-Catherine,SETRAM,712
+M,SETRAM,M,La Mancelle,3,E7313B,FFFFFF,20000,,,SETRAM,
+FLEXSOIR_A,SETRAM,FLEX-SOIR A,Flex Soir zone A,3,ea5284,FFFFFF,20060,,,,
+FLEXSOIR_B,SETRAM,FLEX-SOIR B,Flex Soir zone B,3,659768,FFFFFF,20061,,,,
+FLEXSOIR_C,SETRAM,FLEX-SOIR C,Flex Soir zone C,3,00719a,FFFFFF,20062,,,,
+FLEXSOIR_D,SETRAM,FLEX-SOIR D,Flex Soir zone D,3,82324d,FFFFFF,20063,,,,
